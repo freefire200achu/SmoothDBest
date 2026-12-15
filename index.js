@@ -1647,6 +1647,7 @@ function startRandomJump(bot) {
     )
       return;
     try {
+      bot.setControlState("sneak", true);
       bot.setControlState("jump", true);
       setTimeout(() => {
         if (bot && typeof bot.setControlState === "function")
