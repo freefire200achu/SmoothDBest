@@ -39,21 +39,22 @@
     "max-reconnect-delay": 120000
   },
   "movement": {
+  "enabled": true,
+  "sneak": true,
+  "circle-walk": {
     "enabled": true,
-     "sneak": true
-    "circle-walk": {
-      "enabled": true,
-      "radius": 4,
-      "speed": 3000
-    },
-    "look-around": {
-      "enabled": true,
-      "interval": 5000
-    },
-    "random-jump": {
-      "enabled": false,
-      "interval": 10000
-    }
+    "radius": 4,
+    "speed": 3000
+  },
+  "look-around": {
+    "enabled": true,
+    "interval": 5000
+  },
+  "random-jump": {
+    "enabled": false,
+    "interval": 10000
+  }
+}
   },
   "modules": {
     "avoidMobs": false,
