@@ -1508,8 +1508,6 @@ function initializeModules(bot, mcData, defaultMove) {
       30000 + Math.floor(Math.random() * 90000),
     );
 
-      120000 + Math.floor(Math.random() * 180000),
-    );
 
     // FIX: micro-walk only when circle-walk is NOT running, to avoid interrupting pathfinder
     if (
