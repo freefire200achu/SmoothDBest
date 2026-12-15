@@ -1616,7 +1616,6 @@ function startCircleWalk(bot, defaultMove) {
       const z = bot.entity.position.z + Math.sin(angle) * radius;
       bot.setControlState("sneak", true);
       bot.pathfinder.setMovements(defaultMove);
-      bot.pathfinder.setGoal(
         new GoalBlock(
           Math.floor(x),
           Math.floor(bot.entity.position.y),
