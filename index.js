@@ -1508,9 +1508,6 @@ function initializeModules(bot, mcData, defaultMove) {
       30000 + Math.floor(Math.random() * 90000),
     );
 
-  
-        }
-      },
       120000 + Math.floor(Math.random() * 180000),
     );
 
