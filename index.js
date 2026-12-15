@@ -1543,8 +1543,7 @@ function initializeModules(bot, mcData, defaultMove) {
             addLog("[AntiAFK] Walk error:", e.message);
           }
         },
-        120000 + Math.floor(Math.random() * 360000),
-      );
+        
     }
 
     if (config.utils["anti-afk"].sneak) {
