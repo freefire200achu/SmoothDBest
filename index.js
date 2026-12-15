@@ -1615,13 +1615,14 @@ function startCircleWalk(bot, defaultMove) {
       const x = bot.entity.position.x + Math.cos(angle) * radius;
       const z = bot.entity.position.z + Math.sin(angle) * radius;
       bot.setControlState("sneak", true);
-      bot.pathfinder.setMovements(defaultMove);
-        new GoalBlock(
-          Math.floor(x),
-          Math.floor(bot.entity.position.y),
-          Math.floor(z),
-        ),
-      );
+    bot.pathfinder.setMovements(defaultMove);
+bot.pathfinder.setGoal(
+  new GoalBlock(
+    Math.floor(x),
+    Math.floor(bot.entity.position.y),
+    Math.floor(z),
+  ),
+);
       angle += Math.PI / 4;
       botState.lastActivity = Date.now();
     } catch (e) {
