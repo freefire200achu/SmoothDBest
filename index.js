@@ -1517,7 +1517,7 @@ function initializeModules(bot, mcData, defaultMove) {
         config.movement["circle-walk"].enabled
       )
     ) {
-      addInterval(
+            addInterval(
         () => {
           if (
             !bot ||
@@ -1529,19 +1529,17 @@ function initializeModules(bot, mcData, defaultMove) {
             const yaw = Math.random() * Math.PI * 2;
             bot.look(yaw, 0, true);
             bot.setControlState("forward", true);
-            setTimeout(
-              () => {
-                if (bot && typeof bot.setControlState === "function")
-                  bot.setControlState("forward", false);
-              },
-              500 + Math.floor(Math.random() * 1500),
-            );
+            setTimeout(() => {
+              if (bot && typeof bot.setControlState === "function")
+                bot.setControlState("forward", false);
+            }, 500 + Math.floor(Math.random() * 1500));
             botState.lastActivity = Date.now();
           } catch (e) {
             addLog("[AntiAFK] Walk error:", e.message);
           }
         },
-        
+        10000,
+      );
     }
 
     if (config.utils["anti-afk"].sneak) {
