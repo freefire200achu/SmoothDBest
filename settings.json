@@ -39,7 +39,7 @@
     "max-reconnect-delay": 120000
   },
 "movement": {
-  "enabled": true,
+  "enabled": false,
   "sneak": {
     "enabled": true
   },
