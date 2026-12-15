@@ -1270,7 +1270,8 @@ function createBot() {
 
       // FIX: use bot.version (auto-detected) instead of config value so minecraft-data always matches
       const mcData = require("minecraft-data")(bot.version);
-      const defaultMove = new Movements(bot, mcData);
+     const defaultMove = new Movements(bot, mcData);
+defaultMove.sneak = true;
       defaultMove.allowFreeMotion = false;
       defaultMove.canDig = false;
       defaultMove.liquidCost = 1000;
