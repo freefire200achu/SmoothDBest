@@ -43,10 +43,9 @@
   "sneak": {
     "enabled": true
   },
-  "random-jump": {
+     "random-jump": {
     "enabled": true,
     "interval": 10000
-  }
   },
   "modules": {
     "avoidMobs": false,
