@@ -38,14 +38,15 @@
     "auto-reconnect-delay": 2000,
     "max-reconnect-delay": 120000
   },
-  "movement": {
-  "enabled": false,
+"movement": {
+  "enabled": true,
   "sneak": {
     "enabled": true
   },
-     "random-jump": {
+  "stand-up": {
     "enabled": true,
-    "interval": 10000
+    "interval": 900000
+  }
   },
   "modules": {
     "avoidMobs": false,
