@@ -53,7 +53,6 @@
     "enabled": false,
     "interval": 10000
   }
-}
   },
   "modules": {
     "avoidMobs": false,
